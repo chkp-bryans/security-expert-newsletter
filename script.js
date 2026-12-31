@@ -33,7 +33,6 @@ function makeCard(item, isProduct) {
   const time = element("time", "", `Issue: ${formatDate(item.date)}`);
   time.dateTime = item.date;
   meta.append(time);
-  if (item.date > new Date().toISOString().slice(0, 10)) meta.append(" · forthcoming");
   if (item.eventDate) {
     const event = element("p", "event-date", `${isPastEvent(item) ? "Past event" : "Upcoming"} · ${item.eventLabel}`);
     body.append(category, event, title, description, meta);
@@ -100,6 +99,10 @@ briefing.forEach((topic) => {
     const visibleCount = Math.max(3, newestCount);
     visible = items.slice(0, visibleCount);
     older = items.slice(visibleCount);
+  }
+  if (topic.id === "support") {
+    section.append(document.getElementById("supportSnapshot").content.cloneNode(true));
+    visible = visible.filter((item) => item.id !== "release-snapshot" && item.id !== "release-table");
   }
   section.append(renderItems(visible, topic.id));
   if (older.length) {

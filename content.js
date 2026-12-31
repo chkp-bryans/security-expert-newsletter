@@ -80,7 +80,7 @@ const briefing = [
     ]
   },
   {
-    id: "support", number: "06", label: "Stay supported", title: "Support & lifecycle",
+    id: "support", number: "06", label: "Support & lifecycle", title: "Stay supported",
     description: "Security advisories, lifecycle resources, and release information in context.",
     items: [
       { id: "release-snapshot", date: "2027-01-01", category: "Historical release snapshot", title: "R82.10 recommended in the January issue", summary: "The January 1 newsletter listed R82.10 with Jumbo Take 54 and SmartConsole Build 432. These are a dated snapshot, not a live recommendation; verify current guidance before upgrading.", url: "https://support.checkpoint.com/results/sk/sk183506", linkLabel: "Check current release guidance" },
