@@ -14,7 +14,7 @@
 <body>
   <header class="topbar">
     <a class="brand" href="#top" aria-label="Check Point newsletter home">
-      <span class="brand-mark" aria-hidden="true"><span></span></span>
+      <img class="brand-logo" src="checkpoint-logo.png" alt="Check Point">
       <span>SECURITY EXPERT</span>
     </a>
     <nav class="nav" aria-label="Newsletter sections">
@@ -22,6 +22,7 @@
       <a href="#threat-intelligence">Threat intelligence</a>
       <a href="#product-updates">Product updates</a>
       <a href="#support">Support</a>
+      <a href="#archive">Archive</a>
     </nav>
     <button class="search-button" type="button" aria-label="Search newsletter" id="searchToggle">Search <span>⌕</span></button>
   </header>
@@ -222,12 +223,28 @@
         </article>
       </div>
     </section>
+    <section class="section" id="archive">
+      <div class="section-heading">
+        <div>
+          <p class="kicker">Previous editions</p>
+          <h2>Newsletter archive</h2>
+        </div>
+        <p>Read the previous four issues. Dates and announcements reflect their time of publication.</p>
+      </div>
+      <div class="archive-grid">
+        <a href="archive.html?issue=2026-12-15"><span>December</span><strong>15</strong><span>2026 · Read issue ↗</span></a>
+        <a href="archive.html?issue=2026-12-01"><span>December</span><strong>01</strong><span>2026 · Updated issue ↗</span></a>
+        <a href="archive.html?issue=2026-11-15"><span>November</span><strong>15</strong><span>2026 · Read issue ↗</span></a>
+        <a href="archive.html?issue=2026-11-01"><span>November</span><strong>01</strong><span>2026 · Read issue ↗</span></a>
+      </div>
+    </section>
   </main>
 
   <footer>
     <div>
-      <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><span></span></span><span>SECURITY EXPERT</span></a>
+      <a class="brand footer-brand" href="#top"><img class="brand-logo" src="checkpoint-logo.png" alt="Check Point"><span>SECURITY EXPERT</span></a>
       <p>Technical Newsletter · January 1, 2027</p>
+      <p>Logo from the <a href="https://www.checkpoint.com/about-us/online-press-kit/">Check Point press kit</a>.</p>
     </div>
     <div class="footer-links">
       <a href="https://www.checkpoint.com/support-services/" target="_blank" rel="noopener">Support</a>
@@ -238,10 +255,13 @@
 
   <dialog id="searchDialog">
     <form method="dialog">
-      <label for="searchInput">Search this issue</label>
-      <input id="searchInput" type="search" placeholder="Try “quantum”, “AI”, or “Email”">
+      <label for="searchInput">Search all issues</label>
+      <input id="searchInput" type="search" placeholder="Try “quantum”, “AI”, or “Email”" autocomplete="off">
       <button type="submit" aria-label="Close search">×</button>
     </form>
+    <p class="search-hint">Keyword search runs in your browser. It is not AI-powered.</p>
+    <p id="searchStatus" role="status" aria-live="polite">Enter a search term.</p>
+    <div id="searchResults" class="search-results"></div>
   </dialog>
   <script src="script.js"></script>
 </body>

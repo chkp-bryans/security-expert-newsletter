@@ -41,6 +41,7 @@ a { color: inherit; }
   text-decoration: none;
   white-space: nowrap;
 }
+.brand-logo { width: 112px; height: auto; display: block; }
 .brand-mark {
   width: 34px;
   height: 34px;
@@ -320,6 +321,23 @@ dialog form { display: grid; grid-template-columns: 1fr 42px; gap: 8px; }
 dialog label { grid-column: 1 / -1; font: 800 18px "Manrope", sans-serif; }
 dialog input { height: 48px; border: 1px solid #ccd3de; border-radius: 4px; padding: 0 14px; font: 16px "DM Sans", sans-serif; }
 dialog button { height: 48px; border: 0; background: var(--ink); color: #fff; border-radius: 4px; font-size: 22px; cursor: pointer; }
+.archive-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.archive-grid a { display: grid; gap: 8px; padding: 28px; background: var(--paper); border: 1px solid var(--line); text-decoration: none; }
+.archive-grid a:hover { border-color: var(--pink); }
+.archive-grid span { color: var(--muted); font-size: 13px; }
+.archive-grid strong { font: 800 42px "Manrope", sans-serif; color: var(--pink); }
+.archive-page { max-width: 1000px; margin: auto; padding: 64px 38px; }
+.archive-page .kicker { margin-top: 40px; }
+.archive-page h1 { font: 800 clamp(36px, 5vw, 58px) "Manrope", sans-serif; letter-spacing: -.04em; }
+.archive-notice { color: var(--muted); line-height: 1.6; }
+.issue-content { margin-top: 40px; line-height: 1.65; overflow-wrap: anywhere; }
+.issue-content > div { min-height: 1.65em; white-space: pre-wrap; scroll-margin-top: 100px; }
+.issue-content a { color: #2848a4; }
+.search-hint, #searchStatus { color: var(--muted); font-size: 13px; line-height: 1.5; }
+.search-results { max-height: 50vh; overflow-y: auto; }
+.search-results a { display: grid; gap: 5px; padding: 14px 0; border-top: 1px solid var(--line); text-decoration: none; }
+.search-results a:hover strong { color: var(--pink); }
+.search-results span { color: var(--muted); font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
 @media (max-width: 900px) {
   .topbar { padding: 0 20px; }
   .nav { display: none; }
@@ -346,10 +364,14 @@ dialog button { height: 48px; border: 0; background: var(--ink); color: #fff; bo
   .update-grid { grid-template-columns: 1fr; }
   .update-card.wide { grid-column: auto; grid-template-columns: 1fr; gap: 24px; }
   .support-layout { grid-template-columns: 1fr; }
+  .archive-grid { grid-template-columns: repeat(2, 1fr); }
   footer { padding: 38px 20px; }
 }
 @media (max-width: 560px) {
   .brand { font-size: 11px; }
+  .brand-logo { width: 90px; }
+  .topbar { gap: 10px; }
+  .archive-page { padding: 48px 20px; }
   .search-button { font-size: 0; width: 40px; padding: 0; }
   .search-button span { margin: 0; font-size: 18px; }
   .hero h1 { font-size: 48px; }

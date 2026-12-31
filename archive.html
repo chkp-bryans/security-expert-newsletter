@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <title>Newsletter archive | Security Expert</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Check Point newsletter home">
+      <img class="brand-logo" src="checkpoint-logo.png" alt="Check Point">
+      <span>SECURITY EXPERT</span>
+    </a>
+    <nav class="nav" aria-label="Newsletter navigation">
+      <a href="index.html">Current issue</a>
+      <a href="index.html#archive">All issues</a>
+    </nav>
+    <button class="search-button" type="button" aria-label="Search newsletters" id="searchToggle">Search <span>⌕</span></button>
+  </header>
+  <main class="archive-page">
+    <a class="inline-link" href="index.html#archive">← All issues</a>
+    <p class="kicker">Newsletter archive</p>
+    <h1 id="issueTitle">Loading issue…</h1>
+    <p class="archive-notice">Issue text includes historical announcements and links. Email images, an individual contact address, and email-routing details are omitted.</p>
+    <div id="issueContent" class="issue-content" aria-live="polite"><noscript>JavaScript is required to display this issue.</noscript></div>
+  </main>
+  <footer>
+    <p>Check Point Security Expert Technical Newsletter</p>
+    <a href="index.html#archive">Browse the archive</a>
+  </footer>
+  <dialog id="searchDialog">
+    <form method="dialog">
+      <label for="searchInput">Search all issues</label>
+      <input id="searchInput" type="search" placeholder="Try “quantum”, “AI”, or “Email”" autocomplete="off">
+      <button type="submit" aria-label="Close search">×</button>
+    </form>
+    <p class="search-hint">Keyword search runs in your browser. It is not AI-powered.</p>
+    <p id="searchStatus" role="status" aria-live="polite">Enter a search term.</p>
+    <div id="searchResults" class="search-results"></div>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>

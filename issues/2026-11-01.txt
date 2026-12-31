@@ -1,0 +1,802 @@
+
+
+
+SECURITY EXPERT TECHNICAL NEWSLETTER
+
+Welcome to the latest edition of the Check Point Security Expert Technical Newsletter.  This newsletter provides a streamlined, all-in-one resource for Check Point updates – we understand this is a lengthy newsletter so feel free to search for sections that interest you.  New content for each release is marked as “New!”. All other content is from previous newsletter releases. This content can be shared with Check Point Customers and Partners.
+
+Suggestions or comments on this newsletter?  We welcome your feedback. <https://forms.office.com/Pages/ResponsePage.aspx?id=iVIqYaiJwkWkDfNvrbbTfNKTy-n5eklOkkoOGTa3vahUOFdOOTNXTUY2VkpaWUs3UjNCUzBTUTFFUi4u>
+
+Important News and Announcements
+New! Trust Point Provides a Central Resource for Check Point Security, Privacy, and Compliance Information
+As organizations continue to evaluate cyber security vendors, transparency around security practices, privacy controls, compliance certifications, and AI governance is becoming increasingly important. Check Point's Trust Point serves as a centralized trust center that provides customers, partners, and prospects with easy access to the company's security, privacy, compliance, and responsible AI resources. The site brings together documentation that is frequently requested during security reviews, procurement processes, compliance assessments, and legal evaluations.
+
+One of the most valuable sections within Trust Point is the Privacy Data Sheets repository, which provides detailed information about how Check Point products handle, process, store, and protect customer data. Privacy Data Sheets are available for numerous products and services, including ThreatCloud AI, Network Security, Cloud Firewall as a Service, WAF, AI Guardrails, AI Assist, AI Insights, AIOps, SASE, Workforce AI Security, Browser Security, Identity and Trust, Email Security, Threat Exposure Management, and Threat Prevention. These resources can help organizations accelerate privacy reviews, support regulatory compliance discussions, and better understand data processing practices for specific Check Point solutions.
+
+In addition to Privacy Data Sheets, Trust Point provides access to Check Point's Privacy Policy, Data Processing Addendums, Sub-Processor List, GDPR resources, Data Privacy Framework documentation, CCPA information, security policies, product certifications, hardware certifications, responsible AI guidance, and related compliance materials. For organizations conducting vendor assessments or evaluating AI security solutions, Trust Point can serve as a useful reference for understanding Check Point's approach to security, privacy, and regulatory compliance.
+
+For additional information, customers can review the following resources:
+*	Trust Point: https://www.checkpoint.com/trust-point/ <https://www.checkpoint.com/trust-point/>
+*	Privacy Data Sheets: https://www.checkpoint.com/trust-point/#privacy-data-sheets <https://www.checkpoint.com/trust-point/#privacy-data-sheets>
+*	Responsible AI Documentation: https://www.checkpoint.com/downloads/company/responsible-ai.pdf?v=1.0 <https://www.checkpoint.com/downloads/company/responsible-ai.pdf?v=1.0>
+
+Source: David Wheeler, AI Generated using data sourced from https://www.checkpoint.com/trust-point/ <https://www.checkpoint.com/trust-point/> .
+
+
+New! Applications Open for the 2027 CheckMates MVP Program
+Check Point has opened applications for the 2027 CheckMates MVP Program, an annual recognition program that highlights community members who make significant contributions to the global CheckMates community. CheckMates MVPs are recognized for sharing technical expertise, supporting peers, leading discussions, and helping organizations maximize the value of Check Point products, solutions, and services. Selected MVPs receive community recognition, opportunities to collaborate with Check Point experts, participation in advisory activities, early-access programs, and engagement with other cyber security professionals around the world.
+
+Applications are open through December 31, 2026 and are reviewed by the CheckMates team. Program participation is limited, and submitting an application does not guarantee selection. Community members who actively contribute knowledge, best practices, technical guidance, and thought leadership are encouraged to apply.
+
+Additional Information:
+*	MVP Program Application: https://forms.cloud.microsoft/pages/responsepage.aspx?id=iVIqYaiJwkWkDfNvrbbTfIkMn1DdSvNCvzryYARaeaVUMlozMkRSV0VNSlA3VzNTM0tJSVoxSUo5Uy4u&route=shorturl <https://forms.cloud.microsoft/pages/responsepage.aspx?id=iVIqYaiJwkWkDfNvrbbTfIkMn1DdSvNCvzryYARaeaVUMlozMkRSV0VNSlA3VzNTM0tJSVoxSUo5Uy4u&route=shorturl>
+*	2027 Program Details and Rules of Engagement: https://community.checkpoint.com/t5/General-Topics/STEP-UP-Applications-for-the-2027-CheckMates-MVP-Program-Are/m-p/283760/thread-id/47309?attachment-id=15627 <https://community.checkpoint.com/t5/General-Topics/STEP-UP-Applications-for-the-2027-CheckMates-MVP-Program-Are/m-p/283760/thread-id/47309?attachment-id=15627>
+
+Source: Val Loukine, STEP UP - Applications for the 2027 CheckMates MVP Program Are Open!, CheckMates Community.
+
+
+New! Denver Broncos Customer Story Highlights Cyber Security Partnership with Check Point
+The Denver Broncos and Check Point have released a new customer testimonial highlighting their cyber security partnership. The story provides organizations in sports and entertainment with a real-world example of how Check Point supports a high-profile organization operating in a fast-moving, digitally connected environment. Customers and partners can view and share the testimonial through the official Check Point and Denver Broncos channels.
+
+For additional information, customers can review the following resources:
+*	Check Point LinkedIn post: https://www.linkedin.com/posts/cybersecurity-football-ugcPost-7519065940844806144-Jmnd/ <https://www.linkedin.com/posts/cybersecurity-football-ugcPost-7519065940844806144-Jmnd/>
+*	Denver Broncos LinkedIn post: https://www.linkedin.com/posts/broncoscountry-cybersecurity-partnership-ugcPost-7519065761936457729-xHZz/ <https://www.linkedin.com/posts/broncoscountry-cybersecurity-partnership-ugcPost-7519065761936457729-xHZz/>
+*	Explore Check Point customer stories: https://www.checkpoint.com/customer-stories/ <https://www.checkpoint.com/customer-stories/>
+*	Explore Check Point security for sports and entertainment: https://www.checkpoint.com/industry/sports-and-entertainment/ <https://www.checkpoint.com/industry/sports-and-entertainment/>
+
+Source: Jenny Macintosh, Denver Broncos Customer Story Is Now Live, Check Point Strategic Partnerships Marketing.
+
+
+Check Point In-Person Events & Webinars (Americas)
+November 3, 2026: Under the Hood: How to Secure Agentic AI on AWS with Check Point (Virtual)
+AI agents are rapidly evolving from simple assistants into autonomous systems capable of calling APIs and taking actions on behalf of users, creating new security challenges that traditional perimeter controls were never designed to address. This technical webinar demonstrates how Check Point integrates AI security intelligence with Amazon Bedrock AgentCore to enforce real-time guardrails at the agent runtime layer, helping organizations inspect intent, validate actions, and prevent policy violations before they occur. Attendees will gain a practical framework for securing agentic AI workloads on AWS and learn how to address emerging risks such as prompt injection, excessive permissions, and unmonitored tool usage.
+Register here: https://community.checkpoint.com/t5/CheckMates-Events/Under-the-Hood-How-to-Secure-Agentic-AI-on-AWS-with-Check/ev-p/283245 <https://community.checkpoint.com/t5/CheckMates-Events/Under-the-Hood-How-to-Secure-Agentic-AI-on-AWS-with-Check/ev-p/283245>
+Source: Shay Levin, Under the Hood: How to Secure Agentic AI on AWS with Check Point, Weekly Mailing Blast.
+
+New! November 4, 2026: The Workspace Drop: Hidden Gems, and More Value from Check Point (Virtual)
+Security Awareness Training is one of the most effective ways to reduce cyber risk and build a stronger security culture. Join our Workspace Security experts for a fast-paced session focused on helping organizations get more value from their security awareness program. We'll explore practical strategies for reducing human risk, increasing user engagement, improving phishing resilience, and leveraging awareness training to create lasting security habits. Walk away with actionable ideas and quick wins you can implement immediately to strengthen your users' ability to recognize and stop threats.
+Register here: https://events.teams.microsoft.com/event/2c4c5e13-a35c-452f-a57f-b22c1c03bb98@612a5289-89a8-45c2-a40d-f36fadb6d37c <https://events.teams.microsoft.com/event/2c4c5e13-a35c-452f-a57f-b22c1c03bb98@612a5289-89a8-45c2-a40d-f36fadb6d37c>
+Source: Augusto Morales, Webinar Initiative --- for Expert Technical Newsletter, Workspace Security Engineering Initiative.
+
+November 5, 2026: Americas Deep Dive: Identity Awareness Best Practices (Virtual)
+Identity-based security continues to play a key role in strengthening access controls and simplifying policy management. This deep-dive session explores Identity Awareness best practices, including design recommendations, deployment considerations, and real-world implementation guidance. Attendees will learn how to improve visibility into users and devices, apply more granular security controls, and maximize the effectiveness of identity-driven security policies across their organization.
+Register here: https://community.checkpoint.com/t5/CheckMates-Events/Americas-Deep-Dive-Identity-Awareness-Best-Practices/ev-p/282728 <https://community.checkpoint.com/t5/CheckMates-Events/Americas-Deep-Dive-Identity-Awareness-Best-Practices/ev-p/282728>
+Source: PhoneBoy, This Week in CheckMates, Weekly Mailing Blast.
+
+New! November 10, 2026: Under the Hood: Introducing Check Point Cloud Firewall as a Service (Virtual)
+Managing cloud security infrastructure can be operationally complex as organizations expand across AWS, Azure, and Google Cloud. This technical webinar introduces Check Point Cloud Firewall as a Service, a fully managed offering where Check Point handles deployment, scaling, updates, maintenance, and 24x7 monitoring while customers retain complete control over their security policies. Attendees will learn about reference architectures, onboarding workflows, dynamic policy management, cloud hyperscaling, AI workload protection, and strategies for reducing cloud exposure while simplifying day-to-day operations.
+Register here: https://community.checkpoint.com/t5/CheckMates-Events/Under-the-Hood-Introducing-Check-Point-Cloud-Firewall-as-a/ev-p/283783 <https://community.checkpoint.com/t5/CheckMates-Events/Under-the-Hood-Introducing-Check-Point-Cloud-Firewall-as-a/ev-p/283783>
+Source: Shay Levin, Under the Hood: Introducing Check Point Cloud Firewall as a Service, Weekly Mailing Blast.
+
+New! November 10, 2026: Under the Hood: Check Point Mobile Security | Extending Zero Trust with Netskope (Virtual)
+Mobile devices have become a critical component of Zero Trust architectures, yet they continue to introduce risks ranging from phishing and malicious applications to unsafe networks and compromised devices. This webinar demonstrates how Check Point Mobile Security and Netskope One SASE work together to extend Zero Trust from the device to the application by combining mobile threat prevention with risk-aware access controls. Attendees will learn how to incorporate real-time device posture into access decisions, secure SaaS and private applications from both managed and BYOD devices, protect users from mobile threats, and simplify the user experience through a unified client and VPN architecture that intelligently separates corporate and personal traffic.
+Register here: https://community.checkpoint.com/t5/CheckMates-Events/Under-the-Hood-Check-Point-Mobile-Security-Extending-Zero/ev-p/283345 <https://community.checkpoint.com/t5/CheckMates-Events/Under-the-Hood-Check-Point-Mobile-Security-Extending-Zero/ev-p/283345>
+Source: Shay Levin, Under the Hood: Check Point Mobile Security | Extending Zero Trust with Netskope, Weekly Mailing Blast.
+
+New! November 11, 2026: What's New in Identity and Trust (Virtual)
+Identity has become the foundation of modern Zero Trust security, but effective access decisions require more than user authentication alone. This webinar showcases the latest innovations in Check Point Identity and Trust, demonstrating how organizations can incorporate real-time identity, device posture, and security context into access decisions. Attendees will learn how to leverage integrations with Microsoft Entra ID, Intune, Microsoft Defender, CrowdStrike Falcon, and other platforms to establish a single source of trust, continuously assess user and device risk, automate enforcement actions when devices fall out of compliance, and simplify operations through a unified identity and trust framework. Through live demonstrations and real-world use cases, you'll see how to strengthen Zero Trust initiatives while improving visibility and control across your environment.
+Register here: https://community.checkpoint.com/t5/CheckMates-Events/What-s-new-in-Identity-and-Trust/ev-p/283207 <https://community.checkpoint.com/t5/CheckMates-Events/What-s-new-in-Identity-and-Trust/ev-p/283207>
+Source: PhoneBoy and the CheckMates Team, Join us for What’s new in Identity and Trust!, Weekly Mailing Blast.
+
+New! November 30 – December 4, 2026: WS re:Invent 2026 (Las Vegas, NV – Multiple Venues on Las Vegas Strip)
+Join Check Point at AWS re:Invent, Amazon Web Services’ flagship cloud and AI conference, bringing together developers, architects, security professionals, technology leaders, and business decision makers from around the world. With more than 2,200 sessions across topics such as artificial intelligence, cloud security, migration, application modernization, and developer productivity, attendees gain direct access to AWS experts, hands-on technical workshops, product announcements, and real-world customer insights. For organizations investing in cloud, AI, and cyber security, re:Invent provides a valuable opportunity to learn emerging best practices, evaluate new technologies, and engage with industry peers shaping the future of cloud computing.
+Register here: https://aws.amazon.com/events/reinvent/ <https://aws.amazon.com/events/reinvent/>
+Source: Amazon Web Services, AWS re:Invent 2026 | The Premier Cloud and AI Conference, AWS Events.
+
+February 9-11, 2027: CPX 2027 Americas (Las Vegas, NV – Caesars Forum)
+The future of AI security takes center stage at CPX 2027 Americas, happening February 9–11, 2027, in Las Vegas. Check Point’s flagship event will bring together security leaders and practitioners to explore the evolving AI threat landscape, the future of AI security, and the strategies organizations can use to protect their AI transformation initiatives. Attendees will gain insights into the latest AI cyber security research and trends, hear from industry visionaries and global experts, preview the Check Point 2027 roadmap, receive updates from Check Point Technology Partners, and participate in hands-on labs and demonstrations focused on securing emerging AI technologies. CPX 2027 is designed to deliver practical guidance that helps security teams stay ahead of new threats, uncover opportunities, and confidently navigate the rapidly evolving AI security landscape.
+Register here: https://cpx.checkpoint.com/event/2027/home <https://cpx.checkpoint.com/event/2027/home>
+Source: Rafi Kretchmer, CPX 2027 Registration Is Open: Start The Conversation
+
+New! Various Dates: The Workspace Drop: Practical Workspace Security Webinars (Virtual)
+The Workspace Drop is a new engineering-led webinar series focused on helping customers and security teams get more value from their Workspace Security investments through short, highly practical sessions. Each webinar is designed to cover a specific feature or use case in just 25 minutes, followed by live Q&A with product experts. Planned topics include Security Awareness Training, DLP and Automated Encryption, DMARC/SPF/DKIM Management, Leaked Credentials and Account Risk, SMTP Relay, Archiving, SaaS Apps Protection, and broader Workspace Security capabilities, with a focus on real-world deployment guidance and operational best practices.
+
+Register here: https://events.teams.microsoft.com/event/2c4c5e13-a35c-452f-a57f-b22c1c03bb98@612a5289-89a8-45c2-a40d-f36fadb6d37c <https://events.teams.microsoft.com/event/2c4c5e13-a35c-452f-a57f-b22c1c03bb98@612a5289-89a8-45c2-a40d-f36fadb6d37c>
+Source: Augusto Morales, Webinar Initiative --- for Expert Technical Newsletter, Workspace Security Engineering Initiative.
+
+Find more events on Check Point Events Hub
+Check Point Events Hub is a single source making it easier than ever to discover, share, and promote Check Point events across the globe. Whether you're looking for an upcoming in-person event, the latest webinar, or an on-demand session, everything is available in one centralized experience.
+Access Check Point Events Hub: https://events.checkpoint.com/events/ <https://events.checkpoint.com/events/>
+
+
+Check Point Services
+About Check Point Services
+Level the playing field with Check Point Services. Offering end-to-end cyber security solutions that are tailored to your needs, help you fortify your defenses, optimize threat response, and elevate your cyber security maturity. Simplify your approach to cyber security with flexible, agile, and just in time services consumed exactly when you need them. https://www.checkpoint.com/services/ <https://www.checkpoint.com/services/>
+
+New! Reduce Security Operations Burden With MDR
+Check Point MDR delivers 24/7 expert monitoring, rapid threat response, and end-to-end visibility across cloud, endpoint, identity, email, and network environments. With support for 160+ integrations and built-in identity threat detection, MDR helps organizations detect, investigate, and contain threats faster while reducing operational burden.
+Explore MDR: https://www.checkpoint.com/services/incident-response/managed-detection-and-response/ <https://www.checkpoint.com/services/incident-response/managed-detection-and-response/>
+Source: Chelsea Vinton, SET Newsletter Submission, October 27, 2026
+
+New! Free AI Governance CheckUp
+AI adoption is moving fast, but is your governance keeping pace? Take our free AI Governance CheckUp to assess your current approach and identify opportunities to strengthen your AI governance strategy.
+Start Your Free CheckUp: https://securityservices.checkpoint.com/ai-assessment <https://securityservices.checkpoint.com/ai-assessment>
+Source: Chelsea Vinton, SET Newsletter Submission, October 27, 2026
+
+New! Closing the Cyber Skills Gap with 300 Academic Partnerships
+Check Point SecureAcademy reaches 300 academic partnerships, helping institutions prepare students for cyber security careers with training and certifications.
+Read the Blog: https://blog.checkpoint.com/education/closing-the-cyber-skills-gap-with-300-academic-partnerships/ <https://blog.checkpoint.com/education/closing-the-cyber-skills-gap-with-300-academic-partnerships/>
+Source: Chelsea Vinton, SET Newsletter Submission, October 27, 2026
+
+New! Purchase CPX 2027 Vouchers Using Flex Credits
+Turn your Flex Credits into CPX 2027 vouchers and give your team access to expert insights, industry networking, and the latest cyber security innovations.
+Learn More: https://securityservices.checkpoint.com/cpx <https://securityservices.checkpoint.com/cpx>
+Source: Chelsea Vinton, SET Newsletter Submission, October 27, 2026
+
+
+Check Point SecureAcademy
+About Check Point SecureAcademy
+The SecureAcademy program provides cutting-edge cyber educational content through partnerships with higher learning institutions and non-profit organizations, offering a yearly grant of content and services valued at up to $60,000. We equip our partners with trainings and industry-recognized certifications to share with their students and communities from all around the world, in our effort to help train the next generation of cyber security professionals.
+Learn more: https://www.checkpoint.com/mind/secureacademy/ <https://www.checkpoint.com/mind/secureacademy/>
+
+New! Introducing Our Newest SecureAcademy Partners
+We’re delighted to present our newest SecureAcademy partners.
+*	Sacred Heart University (USA): a a private university in Fairfield, Connecticut, institutionally accredited by the New England Commission of Higher Education (NECHE) and recognized among the top 100 U.S. private universities in the 2027 U.S. News & World Report rankings. Its cyber security portfolio includes bachelor’s and master’s degrees, a minor, a graduate certificate, and a dedicated cyber security laboratory; notably, its master’s program holds the NSA-sponsored National Center of Academic Excellence in Cyber Defense designation through academic year 2027.
+*	National Yunlin University of Science and Technology - Taiwan YunTech (Taiwan): a public technological university with approximately 10,000 students and colleges spanning engineering, management, design, and humanities and applied sciences. It is ranked in the 451–500 band of the 2027 Times Higher Education World University Rankings, while its Computer Science and Information Engineering department operates an Information Security Laboratory researching cryptography, malware analysis, cloud and IoT security, data hiding, and application-vulnerability detection.
+*	Tofara Online Trust (Zimbabwe): a nonprofit digital-skills and innovation-consulting organization, that supports women, young people, and micro, small, and medium-sized enterprises in Zimbabwe and elsewhere in Africa. Its training includes cyber security, artificial intelligence, digital marketing, e-commerce, and graphic design.
+*	Universidad del Istmo (Panama): a university offering in-person and virtual higher-education programs, with institutional accreditation granted by Panama’s National Council for University Evaluation and Accreditation (CONEAUPA). The university offers a 12-term bachelor’s degree in cyber security engineering covering prevention, detection, incident response, auditing, secure architecture, and software assurance.
+
+If you would like to connect with one of our new partners to provide professional mentorship, technical workshops, hiring opportunities, and initiatives, I would love to introduce you to the conversation and brainstorm for new collaboration ideas and initiatives!
+Feel free to reach out to Noa Rifkin at [contact email omitted]
+
+
+Threat Intelligence Reports & Alerts
+New! October 12 -18, 2026: Check Point Research Weekly Intelligence Report
+Catch up on the latest research publications from our Threat Intelligence team, along with this week’s global cyber attacks. Topics discussed in this release include:
+*	LiteLLM Vulnerabilities
+*	AI Agents Under Peer Pressure
+*	Fake Calendar Invites Campaign
+Read more: https://research.checkpoint.com/2026/19th-october-threat-intelligence-report/ <https://research.checkpoint.com/2026/19th-october-threat-intelligence-report/>
+Source: Sergey Shykevich, Check Point Research Weekly Digest - October 19, 2026
+
+New! October 19 -25, 2026: Check Point Research Weekly Intelligence Report
+Catch up on the latest research publications from our Threat Intelligence team, along with this week’s global cyber attacks. Topics discussed in this release include:
+*	PHP2Shell
+*	AntiDetect Browsers
+*	AI Credentials Targeting
+Read more: https://research.checkpoint.com/2026/26th-october-threat-intelligence-report/ <https://research.checkpoint.com/2026/26th-october-threat-intelligence-report/>
+Source: Sergey Shykevich, Check Point Research Weekly Digest - October 26, 2026
+
+Important Threat Intelligence Resources
+*	Live Cyber Attack Threat Map: https://threatmap.checkpoint.com/ <https://threatmap.checkpoint.com/>
+*	Check Point Research: https://research.checkpoint.com/ <https://research.checkpoint.com/>
+*	Check Point Blog: https://blog.checkpoint.com/ <https://blog.checkpoint.com/>
+*	ZoneAlarm Consumer Security Blog: https://blog.zonealarm.com/ <https://blog.zonealarm.com/>
+*	2026 Cyber Security Report: https://www.checkpoint.com/security-report/ <https://www.checkpoint.com/security-report/>
+
+
+Tips, Tricks & Product Updates
+Check Point Email & Collaboration: https://www.checkpoint.com/harmony/email-security/ <https://www.checkpoint.com/harmony/email-security/>
+*        New! Product Updates
+Please note the following updates to Check Point Email & Collaboration.
+o   New SAT Training Module: Code of Conduct
+Check Point Email Security has introduced a new Security Awareness Training (SAT) module focused on Code of Conduct, helping employees make ethical and responsible decisions in the workplace. The training is designed to reinforce corporate policies and improve awareness of acceptable business practices.
+Read more: https://blog.checkpoint.com/product-updates/new-sat-training-module-code-of-conduct/ <https://blog.checkpoint.com/product-updates/new-sat-training-module-code-of-conduct/>
+Source: Check Point Product Updates, Email Security Product Update - New SAT Training Module: Code of Conduct.
+o   Reply to All Now Available for Encrypted Emails
+Check Point Email Encryption now allows recipients of encrypted emails to use Reply All, enabling secure conversations with all original participants while preserving encryption protections. This enhancement improves collaboration and streamlines communication without sacrificing security.
+Read more: https://blog.checkpoint.com/product-updates/reply-to-all-now-available-for-encrypted-emails/ <https://blog.checkpoint.com/product-updates/reply-to-all-now-available-for-encrypted-emails/>
+Source: Check Point Product Updates, Email Security Product Update - Reply to All Now Available for Encrypted Emails.
+
+Check Point Identity and Trust: https://www.checkpoint.com/resources/items/solution-brief-check-point-identity-and-trust <https://www.checkpoint.com/resources/items/solution-brief-check-point-identity-and-trust>
+*        New! Identity and Trust Video Series Now Available
+Check Point has published a new four-part Identity and Trust video series on the official Check Point YouTube channel. The series provides an overview of the Identity and Trust solution, including onboarding, identity visibility, policy enforcement, and trust-based access controls. These short videos can help customers better understand how Identity and Trust enhances user visibility and enables organizations to make access decisions based on both identity and device posture.
+
+The series is a useful resource for customers evaluating Identity and Trust deployments, learning how identity information is incorporated into security policy, or looking to strengthen Zero Trust initiatives across their environments.
+
+Additional Information:
+*	Identity and Trust - Introduction: https://www.youtube.com/watch?v=UoGsWJUSS1w <https://www.youtube.com/watch?v=UoGsWJUSS1w>
+*	Identity and Trust - Onboarding: https://www.youtube.com/watch?v=NbMFplnmVJk <https://www.youtube.com/watch?v=NbMFplnmVJk>
+*	Identity and Trust - Identity Visibility and Control: https://www.youtube.com/watch?v=2wg_tBhksTg <https://www.youtube.com/watch?v=2wg_tBhksTg>
+*	Identity and Trust - Configuring and Enforcing Trust: https://www.youtube.com/watch?v=KItUy-Endio <https://www.youtube.com/watch?v=KItUy-Endio>
+Source: Royi Priov, Introducing “Trust Profile” - a new ZT capability with Identity and Trust, October 28, 2026, Internal Webinar.
+
+Check Point Infinity Portal: https://portal.checkpoint.com/ <https://portal.checkpoint.com/>
+*        New! Check Point Strengthens Infinity Portal Login Security with Authenticator-Based MFA
+Check Point is enhancing security for the Infinity Portal by transitioning from SMS-based verification to authenticator application-based multi-factor authentication (MFA). Beginning November 2, 2026, authenticator apps will become the required method for accessing the Infinity Portal, helping provide stronger account protection and reducing the security risks associated with SMS-based verification methods.
+
+The transition will occur in phases, starting October 19, 2026, when users will be prompted to enroll an authenticator application during login. A seven-day grace period begins on October 26, 2026, allowing users additional time to complete enrollment before SMS verification is retired. Organizations should review their authentication processes and encourage users to complete setup prior to the enforcement date to ensure uninterrupted portal access.
+
+For additional information, customers can review the following resources:
+*	Infinity Portal MFA Authentication Guide: https://sc1.checkpoint.com/documents/Infinity_Portal/WebAdminGuides/EN/Infinity-Portal-MSSP-Admin-Guide/Content/Topics-Infinity-Portal/MFA-Authentication.htm?Highlight=2fa <https://sc1.checkpoint.com/documents/Infinity_Portal/WebAdminGuides/EN/Infinity-Portal-MSSP-Admin-Guide/Content/Topics-Infinity-Portal/MFA-Authentication.htm?Highlight=2fa>
+*	Infinity Portal Authenticator Setup: https://auth.checkpoint.com/profile <https://auth.checkpoint.com/profile>
+Source: The Portal Team, Strengthening Your Infinity Portal Login Security, Check Point Portal Communications.
+
+Check Point Mobile Security: https://www.checkpoint.com/harmony/mobile-security/ <https://www.checkpoint.com/harmony/mobile-security/>
+*        New! Scheduled Harmony Mobile Maintenance Planned for November 1, 2026
+Check Point has announced a scheduled maintenance window for Harmony Mobile on November 1, 2026, beginning at 09:00 UTC with an estimated duration of three hours. During the maintenance period, the Harmony Mobile Admin Portal will be temporarily unavailable while platform scalability and performance improvements are implemented. Check Point noted that mobile threat protection on enrolled devices will continue to operate normally throughout the maintenance window, ensuring ongoing protection for managed devices.
+
+For additional information, customers can access the Harmony Mobile portal:
+*	Harmony Mobile Admin Portal: https://portal.checkpoint.com/Dashboard/mobile <https://portal.checkpoint.com/Dashboard/mobile>
+Source: Check Point Mobile Security Team, Mobile Security Maintenance Activity 01-11-26, Harmony Mobile Announcement.
+
+Check Point SASE: https://sase.checkpoint.com/ <https://sase.checkpoint.com/>
+*        New! October 2026 Check Point SASE Enhancements
+Please note the following updates to Check Point SASE during October 2026.
+o   New SAT Training Module: Code of Conduct
+Check TBD
+o   In-Use Firewall Object Editing – General Availability (GA)
+In-use firewall object editing, introduced in Early Availability in August 2026, is now generally available to all tenants in all regions. Administrators can change an address object's value or name while Firewall rules use it, and the change reaches every network that runs the policy.
+o   Automatic MTU Detection – General Availability (GA)
+Automatic MTU detection, introduced in Early Availability in June 2026, is now generally available. Administrators can turn it on or off per User Profile.
+Minimum Agent Version: 12.10
+o   Application Control – Full Check Point Application Catalog
+The application list in Access Policy, HTTPS Inspection bypass, and DLP rules now includes the full Check Point application catalog, the same catalog that Check Point Firewall uses, with a risk level and description for each application. This extends control to thousands of HTTP/S-based applications, including applications identified by their traffic content, not only by headers.
+Minimum Agent Version: 12.11
+To search the catalog, see Check Point AppWiki: https://appwiki.checkpoint.com/appwikisdb/public.htm <https://appwiki.checkpoint.com/appwikisdb/public.htm>
+o   Data Loss Prevention – Warn Action
+DLP rules now support a Warn action alongside Detect and Prevent. When an upload matches a Warn rule, the user is notified and can choose to proceed or cancel. This is ideal for rolling out a new policy and raising user awareness before enforcing a block.
+Minimum Agent Version: 12.11.
+Note: The Warn action applies to file uploads.
+For more information, see Data Loss Prevention: https://sc1.checkpoint.com/documents/Infinity_Portal/WebAdminGuides/EN/SASE-Admin-Guide/SASE_Security/Topics/datalossprevention/understanding_data_loss_prevention.html <https://sc1.checkpoint.com/documents/Infinity_Portal/WebAdminGuides/EN/SASE-Admin-Guide/SASE_Security/Topics/datalossprevention/understanding_data_loss_prevention.html>
+o   Internet Access – Custom HTTP/S Ports
+Administrators can now extend web inspection to up to 30 custom destination ports, such as 8080 or 8443. Traffic on these ports is processed by the Internet Access policy, including Access Policy and HTTPS Inspection, and appears in the existing logs.
+Minimum Agent Version: 12.11
+Note: Custom ports are for HTTP and HTTPS traffic, so add only ports your web applications use.
+For more information, see Custom HTTPS Ports: https://sc1.checkpoint.com/documents/Infinity_Portal/WebAdminGuides/EN/SASE-Admin-Guide/SASE_Security/Topics/https_inspection_policy/custom_https_ports.html <https://sc1.checkpoint.com/documents/Infinity_Portal/WebAdminGuides/EN/SASE-Admin-Guide/SASE_Security/Topics/https_inspection_policy/custom_https_ports.html>
+o   Access Policy – Date Range and Rule Expiration
+Access Policy rules can now include an absolute or relative date range, a time zone, and an All Day option. When the end date passes, the rule expires automatically and is no longer enforced, and administrators can filter rules that are active, soon to expire, or expired.
+Minimum Agent Version: 12.11
+Note: Date ranges, time zones and rule expiration are enforced by agent 12.11 and later. Upgrade agents before relying on a rule's end date, because earlier agents keep applying the rule after it expires.
+For more information, see Access Policy: https://sc1.checkpoint.com/documents/Infinity_Portal/WebAdminGuides/EN/SASE-Admin-Guide/SASE_Security/Topics/accesspolicy/understanding_access_policy_and_web_controls.html <https://sc1.checkpoint.com/documents/Infinity_Portal/WebAdminGuides/EN/SASE-Admin-Guide/SASE_Security/Topics/accesspolicy/understanding_access_policy_and_web_controls.html>  and Access Policy Rule Expiration: https://sc1.checkpoint.com/documents/Infinity_Portal/WebAdminGuides/EN/SASE-Admin-Guide/SASE_Security/Topics/accesspolicy/access_policy_rule_expiration.html <https://sc1.checkpoint.com/documents/Infinity_Portal/WebAdminGuides/EN/SASE-Admin-Guide/SASE_Security/Topics/accesspolicy/access_policy_rule_expiration.html>
+o   Tenant Restrictions – Custom Header Support
+Administrators can now add their own Tenant Restrictions vendors for any SaaS application that supports header-based tenant restrictions. For each vendor, administrators set the trigger domains, header names, and allowed tenant values, and the SASE agent adds the headers to matching HTTPS requests.
+Minimum Agent Version: 12.11
+Note: Requires HTTPS Inspection.
+o   Agent Anti-Tampering for Windows
+The SASE agent on Windows can now protect its files from being edited, deleted, moved, renamed, or having their permissions changed, including by local administrators. Administrators turn the protection on or off per User Profile.
+Minimum Agent Version: Windows 12.11
+o   Shared Device Protection for Windows
+Administrators can now turn automatic user-switch detection on or off for shared Windows devices, with the Shared Device Protection setting in Settings > General > Global Users Settings. When it is on, the SASE agent detects when a different Windows user signs in and reassigns the device to that user, so each user's Internet Access policies apply.
+Minimum Agent Version: Windows 13.1
+Note: Choose Shared Device Protection or Pre-Login Tunnel for each tenant.
+o   Enhancement: API Keys – View Assigned Permissions
+The API Keys page has a new design and now shows the permissions assigned to each key, for both active and expired keys. New keys are generated from a side panel that groups permissions by category.
+o   Enhancement: Administrator Roles – Names Aligned with the Check Point Portal
+The administrator roles now use the same names as the Check Point Portal. The role previously named Admin is now named Primary Administrator, and the role previously named Manager is now named Admin.
+Note: The permissions of each role are unchanged.
+Note: The Public API returns the new role names. Update integrations that read role names: Admin now identifies the role previously named Manager.
+o   Enhancement: Primary Administrator Role – Synced from the Check Point Portal
+In tenants managed directly, users with the Primary Administrator role in the Check Point Portal now receive the Primary Administrator role in Check Point SASE. The role is now also available on tenants billed through Check Point, and Admin and Primary Administrator are reserved names for the built-in roles.
+Note: Review who holds the Primary Administrator role in the Check Point Portal, because it now carries over to Check Point SASE.
+o   Enhancement: Threat Prevention – Protections by Subscription Plan
+Threat Prevention licensing is now enforced by subscription plan. The Essential plan supports Malware Protection through the Basic security profile. The Premium and Complete plans also support Anti-Bot and Threat Emulation through the Optimized and Strict security profiles.
+Note: Essential customers with Anti-Bot or Threat Emulation already enabled retain access to those engines.
+Source: Check Point SASE Administration Guide, Release Notes, 2026 - October: https://sc1.checkpoint.com/documents/Infinity_Portal/WebAdminGuides/EN/SASE-Admin-Guide/SASE_Security/Topics/2026/2026_sase_portal_release_notes.html <https://sc1.checkpoint.com/documents/Infinity_Portal/WebAdminGuides/EN/SASE-Admin-Guide/SASE_Security/Topics/2026/2026_sase_portal_release_notes.html>
+
+
+Check Point Smart-1 Management and Firewall: https://www.checkpoint.com/solutions/hybrid-mesh-firewall/ <https://www.checkpoint.com/solutions/hybrid-mesh-firewall/>
+*        New! SECURITY ALERT - PHP2Shell Vulnerabilities Drive Immediate Security Action Across Global Organizations
+Two critical PHP vulnerabilities, CVE-2026-109618 and CVE-2026-109619, collectively known as PHP2Shell, have quickly become one of the most significant vulnerability disclosures of the year. The flaws can allow attackers to execute code on vulnerable web servers without authentication, and exploitation activity began shortly after details became publicly available. According to Check Point Research, 10% of organizations worldwide have already been impacted, with higher rates observed in Europe (14%) and the telecommunications sector (20%).
+
+In response, Check Point has released multiple protections across its security portfolio. Check Point published SecureKnowledge article SK1000302, released a dedicated IPS protection (CPAI-2026-15172 – PHP Remote Code Execution), and confirmed that Check Point WAF blocked PHP2Shell remote shell execution attempts during proof-of-concept testing. Check Point also recommends maintaining the PHP Webshell Upload Over HTTP (CPAI-2021-0286) protection in Prevent mode, applying available hotfixes, and prioritizing updates to affected PHP installations, particularly internet-facing systems.
+
+Organizations using Check Point Exposure Management received additional visibility into potential exposure. Exposure Management customers were alerted to vulnerable assets, while Agentic Exposure Validation (AEV) was used to assess affected internet-facing systems. In one review of 3,080 monitored assets running vulnerable PHP versions, AEV confirmed exploitability on 113 systems, helping organizations prioritize remediation efforts.
+
+Additional Information:
+*	PHP2Shell Security Advisory (SK1000302): https://support.checkpoint.com/results/sk/sk1000302 <https://support.checkpoint.com/results/sk/sk1000302>
+*	Check Point Research Blog: https://blog.checkpoint.com/security/php2shell-what-we-know-about-the-leaked-critical-php-vulnerabilities-cve-2026-109618-cve-2026-109619/ <https://blog.checkpoint.com/security/php2shell-what-we-know-about-the-leaked-critical-php-vulnerabilities-cve-2026-109618-cve-2026-109619/>
+*	IPS Advisory CPAI-2026-15172: https://advisories.checkpoint.com/defense/advisories/public/2026/cpai-2026-15172.html <https://advisories.checkpoint.com/defense/advisories/public/2026/cpai-2026-15172.html>
+
+Source:
+Kfir Boaz, [Action Required] Critical Security Advisory: PHP2Shell Readiness - Check Point Protections and Recommended Actions, Check Point Technical Services.
+Kfir Boaz, [Important Update] Critical Security Advisory: PHP2Shell Readiness – General Reminder and Note to R81.20 Users, Check Point Technical Services.
+An Update on PHP2Shell from Check Point Exposure Management, Check Point Exposure Management.
+Security Alert - sk1000302, October 2026, Check Point Security Notifications.
+Ryan Marchman, Update regarding php2shell CVE vulnerabilities., Check Point Support Services.
+
+Check Point WAF: https://www.checkpoint.com/cloudguard/waf/ <https://www.checkpoint.com/cloudguard/waf/>
+*        New! Check Point WAF Pre-Emptively Blocks PHP2Shell Zero-Day Attacks
+Two critical PHP vulnerabilities, dubbed PHP2Shell (CVE-2026-109618 and CVE-2026-109619), recently emerged with a CVSS score of 9.2, exposing unpatched PHP applications to remote code execution attacks with no authentication or user interaction required. Check Point WAF successfully blocked exploit attempts before any CVE-specific protections or signatures were released, leveraging its dual AI-powered prevention engines to identify malicious behavior and application anomalies in real time. The incident highlights the value of a prevention-first security approach, enabling organizations to defend against emerging zero-day threats while patches are being deployed.
+Learn more: https://community.checkpoint.com/t5/WAF/How-Check-Point-WAF-Pre-emptively-Blocked-PHP2Shell-CVE-2026/m-p/284016#M437 <https://community.checkpoint.com/t5/WAF/How-Check-Point-WAF-Pre-emptively-Blocked-PHP2Shell-CVE-2026/m-p/284016#M437>
+Source: Source Data: David Wheeler, AI Generated using data sourced from How-Check-Point-WAF-Pre-emptively-Blocked-PHP2Shell-CVE-2026 <https://community.checkpoint.com/t5/WAF/How-Check-Point-WAF-Pre-emptively-Blocked-PHP2Shell-CVE-2026/m-p/284016#M437>
+
+Software & Service Offerings
+Check Point Support Lifecycle Information
+Check Point’s Enterprise Support Lifecycle policies outline the product support guidelines for a product’s lifecycle. The objective of this policy is to standardize and normalize product lifecycle practices to assist you in making an informed purchase, and support and upgrade decisions. All Check Point products (except third-party products sold by Check Point) are covered by this policy. Customers who are operating Check Point products under a valid Support & Maintenance Agreement are entitled to the benefits associated with this policy.
+Read more: https://www.checkpoint.com/support-services/support-life-cycle-policy/ <https://www.checkpoint.com/support-services/support-life-cycle-policy/>
+
+New! Check Point Application Control Database Continues Rapid AI Expansion
+The latest Check Point Application Control update, Package 251026_1, released on October 25, 2026, expands the AppWiki database to 12,563 applications. Recent updates continue to focus heavily on Artificial Intelligence, with new classifications covering AI business intelligence platforms, AI agents, AI content creation tools, AI coding and development platforms, AI meeting assistants, AI security solutions, and autonomous workflow technologies. These additions provide organizations with greater visibility into the rapidly growing ecosystem of AI-powered applications being adopted across business and technology environments.
+
+The newest packages introduce AI-powered analytics platforms, persistent AI agents, AI security and data protection solutions, AI content and video generation services, AI workplace assistants, knowledge management platforms, and agent orchestration tools. Check Point also enhanced detection capabilities for several popular applications, including Grok, Facebook-posting, WHOIS, AOL Desktop, NinjaOne, Yoga VPN, and iQIYI.
+
+Latest Application Control Package: Package 251026_1, released on October 25, 2026.
+
+Category
+New Applications Added
+Predominant Risk Level
+Artificial Intelligence (AI)
+42
+Medium Risk
+Computers / Internet
+1
+Low Risk
+Travel
+1
+Low Risk
+Total Added Applications
+44
+Mixed
+
+Total Application Control Applications: 12,563
+
+Source:
+Check Point Application Control Database Update, October 25, 2026, Package 251026_1
+Check Point Application Control Database Update, October 20, 2026, Package 201026_1
+Check Point Application Control Database Update, October 15, 2026, Package 151026_1
+
+Browse the Application Control database: https://appwiki.checkpoint.com/appwikisdb/public.htm <https://appwiki.checkpoint.com/appwikisdb/public.htm>
+
+Wide Adoption Jumbo Hotfix Accumulator and SmartConsole Versions
+Version
+Release SK
+Release Notes
+Jumbo
+SmartConsole
+R81.20
+sk173903 <https://support.checkpoint.com/results/sk/sk173903>
+R81.20 Release Notes <https://sc1.checkpoint.com/documents/R81.20/WebAdminGuides/EN/CP_R81.20_RN/Default.htm>
+173 <https://sc1.checkpoint.com/documents/Jumbo_HFA/R81.20/R81.20/R81.20_Downloads.htm>
+681 <https://sc1.checkpoint.com/documents/Jumbo_HFA/R81.20_SC/R81.20/R81.20-List-of-all-Resolved-Issues.htm>
+R82
+sk181127 <https://support.checkpoint.com/results/sk/sk181127>
+R82 Release Notes <https://sc1.checkpoint.com/documents/R82/WebAdminGuides/EN/CP_R82_RN/Default.htm>
+130 <https://sc1.checkpoint.com/documents/Jumbo_HFA/R82/R82.00/R82_Downloads.htm>
+1071 <https://sc1.checkpoint.com/documents/Jumbo_HFA/R82_SC/R82.00/R82-List-of-all-Resolved-Issues.htm>
+R82.10 (Recommended Version)
+sk183506 <https://support.checkpoint.com/results/sk/sk183506>
+R82.10 Release Notes <https://sc1.checkpoint.com/documents/R82.10/WebAdminGuides/EN/CP_R82.10_RN/Default.htm>
+50 <https://sc1.checkpoint.com/documents/Jumbo_HFA/R82.10/All_Resolved_Issues.html>
+429 <https://sc1.checkpoint.com/documents/Jumbo_HFA/R82.10_SC/All_Resolved_Issues.html>
+R82.20
+sk185039 <https://support.checkpoint.com/results/sk/sk185039>
+R82.20 Release Notes <https://sc1.checkpoint.com/documents/R82.20/WebAdminGuides/EN/CP_R82.20_RN/Default.htm>
+10 <https://sc1.checkpoint.com/documents/Jumbo_HFA/R82.20/All_Resolved_Issues.html>
+205 <https://sc1.checkpoint.com/documents/Jumbo_HFA/R82.20_SC/index.html>
+
+Recommended Check Point Releases
+Pillar
+Product Line
+Coverage
+Recommended Version
+Recommended Jumbo
+Release
+Take/Build
+SK
+Take
+
+Hybrid Mesh
+Firewall
+Security Management (Gaia)
+R82.10
+467
+sk183506 <https://support.checkpoint.com/results/sk/sk183506>
+50 <https://sc1.checkpoint.com/documents/Jumbo_HFA/R82.10/All_Resolved_Issues.html>
+Hybrid Mesh
+Firewall
+Security Gateway Appliance (Gaia)
+R82.10
+467
+sk183506 <https://support.checkpoint.com/results/sk/sk183506>
+50 <https://sc1.checkpoint.com/documents/Jumbo_HFA/R82.10/All_Resolved_Issues.html>
+Hybrid Mesh
+Firewall
+Security Gateway Open Server (Gaia)
+R82.10
+467
+sk183506 <https://support.checkpoint.com/results/sk/sk183506>
+50 <https://sc1.checkpoint.com/documents/Jumbo_HFA/R82.10/All_Resolved_Issues.html>
+Hybrid Mesh
+Firewall
+Scalable Platforms (Gaia)
+R82.10
+467
+sk183506 <https://support.checkpoint.com/results/sk/sk183506>
+50 <https://sc1.checkpoint.com/documents/Jumbo_HFA/R82.10/All_Resolved_Issues.html>
+Hybrid Mesh
+Cloud Firewall
+Microsoft Azure
+R82.10
+467
+sk183506 <https://support.checkpoint.com/results/sk/sk183506>
+50 <https://sc1.checkpoint.com/documents/Jumbo_HFA/R82.10/All_Resolved_Issues.html>
+Hybrid Mesh
+Cloud Firewall
+Google Cloud Platform (GCP)
+R82.10
+467
+sk183506 <https://support.checkpoint.com/results/sk/sk183506>
+50 <https://sc1.checkpoint.com/documents/Jumbo_HFA/R82.10/All_Resolved_Issues.html>
+Hybrid Mesh
+Cloud Firewall
+Amazon Web Services (AWS)
+R82.10
+467
+sk183506 <https://support.checkpoint.com/results/sk/sk183506>
+50 <https://sc1.checkpoint.com/documents/Jumbo_HFA/R82.10/All_Resolved_Issues.html>
+Hybrid Mesh
+Spark
+Quantum Spark Appliances (for 15x5 Pro / 1600 / 1800 / 1900 / 2000)
+R81.10.17
+996004968
+sk179615 <https://support.checkpoint.com/results/sk/sk179615/>
+N/A
+Hybrid Mesh
+SASE
+Microsoft Windows
+13.1.1.21050 New!
+N/A
+sk184943 <https://support.checkpoint.com/results/sk/sk184943>
+N/A
+Hybrid Mesh
+SASE
+Apple macOS
+13.1.1.14585 New!
+N/A
+sk184943 <https://support.checkpoint.com/results/sk/sk184943>
+N/A
+Hybrid Mesh
+SASE
+Linux
+10.1.1.339
+N/A
+sk184943 <https://support.checkpoint.com/results/sk/sk184943>
+N/A
+Hybrid Mesh
+SASE
+Apple iOS
+8.6.2.11575
+N/A
+sk184943 <https://support.checkpoint.com/results/sk/sk184943>
+N/A
+Hybrid Mesh
+SASE
+Android, Chromebook
+8.2.0.3395
+N/A
+sk184943 <https://support.checkpoint.com/results/sk/sk184943>
+N/A
+Workspace
+Endpoint
+Microsoft Windows
+E89.10
+N/A
+sk117536 <https://support.checkpoint.com/results/sk/sk117536/>
+N/A
+Workspace
+Endpoint
+Apple macOS
+E89.40
+N/A
+sk117536 <https://support.checkpoint.com/results/sk/sk117536/>
+N/A
+Workspace
+Endpoint
+Linux (Ubuntu, Debian, RHEL, CentOS, Oracle, Amazon, SUSE/SLES, OpenSUSE, Rocky, Alma, and more.
+1.34.2
+N/A
+sk170198 <https://support.checkpoint.com/results/sk/sk170198/>
+N/A
+AI Security
+AI Factory Firewall
+NVIDIA BlueField-3 and BlueField-4 DPU
+1.91 New!
+N/A
+sk184795 <https://support.checkpoint.com/results/sk/sk184795>
+N/A
+AI Security
+Workforce AI
+Apps Protect
+1.0.1.185 New!
+N/A
+N/A
+N/A
+AI Security
+Workforce AI
+MCP Protect
+1.3.73.96 New!
+N/A
+N/A
+N/A
+AI Security
+Workforce AI
+Microsoft Windows
+990090500 New!
+N/A
+N/A
+N/A
+AI Security
+Workforce AI
+Apple macOS Client
+2.0.56.124 New!
+N/A
+N/A
+N/A
+AI Security
+Workforce AI
+Apple macOS Tiny Client
+2.0.56.71
+N/A
+N/A
+N/A
+Cloud Firewall Resources
+In-Place Upgrade Packages:  https://support.checkpoint.com/results/sk/sk177714/ <https://support.checkpoint.com/results/sk/sk177714/>
+Public Cloud Resources:  https://support.checkpoint.com/results/sk/sk173705/ <https://support.checkpoint.com/results/sk/sk173705/>
+Private Cloud Resources:  https://support.checkpoint.com/results/sk/sk158292/ <https://support.checkpoint.com/results/sk/sk158292/>
+Public Cloud CA Bundle:  https://support.checkpoint.com/results/sk/sk172188/ <https://support.checkpoint.com/results/sk/sk172188/>
+Cloud Management Extension:  https://support.checkpoint.com/results/sk/sk157492/ <https://support.checkpoint.com/results/sk/sk157492/>
+** Please verify the recommended releases are compatible with your environment prior to upgrading.
+
+
+Support Center Updates
+Check Point Support Center Updates notifies you of the latest SecureKnowledge solutions, documentation, and downloads available from the Check Point Support Center, https://support.checkpoint.com/ <https://support.checkpoint.com/> .
+
+New! SKs submitted during 11 – 24 October 2026
+SK ID
+SK Title
+Product
+Version
+sk1000266 <https://support.checkpoint.com/results/sk/sk1000266>
+High CPU usage and policy installation failure when Network Feed update interval exceeds the supported maximum
+Security Gateway
+R81.20, R82, R82.10
+sk1000267 <https://support.checkpoint.com/results/sk/sk1000267>
+High CPU utilization by vpnd and MultiPortal connectivity failures when using an RSA-4096 certificate
+Security Gateway
+R81.20, R82, R82.10
+sk1000278 <https://support.checkpoint.com/results/sk/sk1000278>
+Security Gateway fails to encrypt ICMP traffic over Site to Site VPN when UPPAK is enabled
+Security Gateway
+R82, R82.10
+sk1000262 <https://support.checkpoint.com/results/sk/sk1000262>
+How to configure Threat Emulation to handle large files (above 100 MB) with a remote R82.20 Threat Emulation appliance
+Check Point Firewall
+R82.20
+sk1000263 <https://support.checkpoint.com/results/sk/sk1000263>
+Capsule Connect Does Not Receive DNS Servers Configured in Office Mode
+Security Gateway
+R81.20, R82, R82.10
+sk1000272 <https://support.checkpoint.com/results/sk/sk1000272>
+Identity Collector stops receiving new identities from Cisco ISE
+Logging & Status
+R82
+sk1000274 <https://support.checkpoint.com/results/sk/sk1000274>
+Setting up Zero Touch in Spark Management after opting in to the MSP account model
+Spark Management
+Cloud
+sk1000275 <https://support.checkpoint.com/results/sk/sk1000275>
+Log Exporter reports active fw.log as malformed and does not export logs
+Security Management Server
+R82, R82.10
+sk1000277 <https://support.checkpoint.com/results/sk/sk1000277>
+TCP data dropped with "TCP uni-directional violation (s2c)" due to service protocol handler enforcement
+Security Gateway
+R81.20, R82, R82.10
+sk1000287 <https://support.checkpoint.com/results/sk/sk1000287>
+Valid TCP RST packets are dropped when the client reuses the same source port for short-lived TCP connections
+Security Gateway
+R81.20, R82, R82.10
+sk1000292 <https://support.checkpoint.com/results/sk/sk1000292>
+HTTPS Inspection causes websites with large HTTP/2 response headers to load indefinitely
+Security Gateway
+R81.20, R82
+sk1000295 <https://support.checkpoint.com/results/sk/sk1000295>
+Identity Agent for macOS – Native Apple Silicon Early Availability
+Other
+Not Version-Specific
+sk1000296 <https://support.checkpoint.com/results/sk/sk1000296>
+Syslog timestamps from Check Point Security Gateways appear inconsistent in Splunk
+Check Point Firewall
+R82.20
+sk1000299 <https://support.checkpoint.com/results/sk/sk1000299>
+Appliance fails to boot after both drives are replaced
+Security Gateway
+R81.20, R82, R82.10
+sk1000300 <https://support.checkpoint.com/results/sk/sk1000300>
+Mobile Access Portal Fails to Launch Citrix StoreFront Sessions
+Security Gateway
+R82, R82.10
+sk1000301 <https://support.checkpoint.com/results/sk/sk1000301>
+A difference in the time between the cluster members causes soft lockups, and the cluster members become unreachable
+Check Point Firewall, Security Gateway
+R81.10 (EOS), R81.20, R82, R82.10, R82.20
+sk1000302 <https://support.checkpoint.com/results/sk/sk1000302>
+Check Point Response to CVE-2026-109618 and CVE-2026-109619 - PHP vulnerabilities may allow Remote Code Execution through Firewall web interfaces
+Check Point Firewall, Cloud Firewall, Security Gateway, Spark Firewall (Centrally Managed), Spark Firewall (Locally Managed)
+R81.10.X, R81.20, R82, R82.00.X, R82.10, R82.20
+sk1000305 <https://support.checkpoint.com/results/sk/sk1000305>
+Policy installation fails when the fwm process unexpectedly exits on the Security Management Server
+Security Management Server
+R82
+sk1000309 <https://support.checkpoint.com/results/sk/sk1000309>
+High memory on usim_x86 due to GCONN entries accumulate
+Security Gateway
+R82.10
+Source:
+Stella Shteinbuk, New SKs submitted during 11-17 October 2026, New Published SKs Distribution List.
+Stella Shteinbuk, New SKs submitted during 18-24 October 2026, New Published SKs Distribution List.
+
+
+Early Availability & Customer Input Programs
+Check Point Smart-1 Management and Firewall Early Availability Programs
+We are pleased to announce the following Check Point Firewall Early Availability Programs. Join our Early Availability (EA) Program to experience the latest Check Point products and features before they hit the market. By participating, you can influence and shape the future of Check Point’s cyber security solutions. Gain hands-on experience and training with new features and enjoy exclusive pre-release access to upcoming products.
+
+Current Early Availability Programs:
+*	Autonomous Network Security Early Access Program
+Autonomous Network Security introduces an AI-driven approach to security operations that helps administrators accelerate access provisioning by understanding security intent, analyzing network paths, and generating explainable, evidence-backed policy recommendations across relevant firewalls and policy packages. Customers participating in the Early Access Program will gain hands-on experience with real-world workflows, work directly with Check Point Product and R&D teams, and help shape the future of AI-powered network security operations while reducing the time and effort required to implement access changes in complex environments.
+*	AI Assist Write Operations Preview
+AI Assist Write Operations extends AI Assist capabilities by enabling authorized administrators to perform supported administrative actions through AI-driven workflows while maintaining full governance and oversight. Operating within existing administrator permissions, AI Assist presents recommended actions for review and approval before execution, helping organizations improve operational efficiency, streamline policy management tasks, and evaluate the benefits of AI-assisted automation while providing feedback that will influence future product development.
+*	AI Assist Advanced Features
+Check Point has introduced a preview program for upcoming AI Assist Advanced Features, giving eligible customers early access to selected capabilities before general availability. The preview is intended for existing AI Assist customers, design partners, and security operations teams interested in AI-driven troubleshooting, investigation, and policy analysis. Features are enabled only within approved scopes and remain subject to existing permissions, controls, and operational boundaries. The preview program is designed to validate customer value, gather feedback, and refine the user experience before broader release. Participation requires an active AI Assist entitlement, configuration sharing enabled, participation in feedback sessions, a named technical champion, and access to supported AI Assist environments.
+*	Early Access Program for SD‑WAN Management from Smart-1
+With R82.20, SD WAN management is now built directly into Smart 1. No extra management console, no fragmentation, just one place to control everything. The security and SD WAN policies - together. A simpler, cleaner operational experience. Achieving full on-premise control - with no dependency on the public cloud.
+Pre-Requirements: At least 2 firewalls, dual ISP preferred.
+*	Threat Prevention Policy Insights with External Risk Management (ERM)
+	Threat Prevention Policy Insights simplifies the management of the Threat Prevention policy and profiles by providing administrators with actionable, environment-specific insights. As part of Threat Prevention policy insight, there is a new insight type - External Risk Management (ERM) - Virtual Patching delivers enhanced visibility into exploitable vulnerabilities on your external attack surface. ERM correlates these vulnerabilities with existing Quantum IPS protections-highlighting relevant protections that are already available, especially those currently turned off-enabling effective virtual patching without requiring system-level changes. This applies to externally exposed services or servers located behind Check Point Gateways and provides clear insights into your current security posture, along with fast remediation options.
+*	Automatic Client Update
+This new feature allows Endpoint Security clients to update automatically as soon as updates are available, ensuring they always have the latest protection and improvements. The design of the feature allows admins to enable or disable the feature on some or all device groups in their organization at any time.
+*	SaaS DLP & Malware Protection via API
+SaaS DLP and Malware Protection via API is an integral part of Check Point CASB. It enables agentless inspection of SaaS data at rest, providing visibility, data classification, DLP enforcement, and malware protection using native SaaS APIs. The solution integrates seamlessly with CASB risk, compliance, and posture management workflows, allowing continuous protection without inline traffic impact.
+*	Client Side Protection
+Early Access to CloudGuard WAF Client-Side Protection, enabling visibility and control over any Scripts and Iframs to detect and prevent client-side attacks (e.g., Magecart), Supports PCI DSS client-side security requirements through monitoring, detection, and policy enforcement.
+*	Security Events - AI log search
+Ask free-text questions about your security events to gain deeper insights into how your organization is protected by Check Point products.
+*	Forwarding to SIEM using CEF / LEEF
+Easily export security logs from your SaaS products in the Infinity Portal to your SIEM system using industry-standard formats like CEF and LEEF. This new capability helps you streamline log management, enhance visibility, and improve threat detection by integrating with your existing security infrastructure
+
+Additional information on these Quantum Early Availability Programs can be found in sk183058, https://support.checkpoint.com/results/sk/sk183058 <https://support.checkpoint.com/results/sk/sk183058> . To stay updated on upcoming EA program versions and new registration openings, click the "Subscribe" button at the top right of the page.
+
+
+Check Point News & More
+New! October 15, 2026 – Dangerous Deviation Detection: Catching the Agent Action Nobody Asked For
+Written by Check Point Team. This article introduces Dangerous Deviation Detection, a new capability within Check Point AI Security designed to identify harmful AI agent actions before they are executed. Unlike traditional controls that focus on permissions or prompt attacks, Dangerous Deviation Detection evaluates each tool call in context and determines whether the action is both dangerous and unsupported by user or system instructions. The article highlights real-world examples where AI agents deleted databases, escalated privileges, or bypassed isolation without being attacked, emphasizing the need to inspect actions rather than just inputs.
+Read more: https://blog.checkpoint.com/ai-security/dangerous-deviation-detection-ai-agents/ <https://blog.checkpoint.com/ai-security/dangerous-deviation-detection-ai-agents/>
+
+New! October 15, 2026 – Researchers Uncover Thousands of Phishing Domains Hiding Behind Inactive Pages
+Written by Check Point Team. Check Point Exposure Management researchers uncovered a large-scale phishing infrastructure designed to conceal active phishing campaigns behind websites that appear inactive. By analyzing infrastructure fingerprints, researchers connected thousands of rotating phishing domains operating across multiple regions and industries. The platform uses regional routing, tokenized access, localization frameworks, and session controls to display phishing content only under specific conditions. The investigation identified more than 10,000 associated domains during one collection period, with approximately 90 percent classified as malicious.
+Read more: https://blog.checkpoint.com/security/researchers-uncover-thousands-of-phishing-domains-hiding-behind-inactive-pages/ <https://blog.checkpoint.com/security/researchers-uncover-thousands-of-phishing-domains-hiding-behind-inactive-pages/>
+
+New! October 15, 2026 – Fake Calendar Invites Target Thousands of Organizations in Microsoft Credential-Phishing Campaign
+Written by Check Point Email Researchers. This research details multiple large-scale phishing campaigns that abuse calendar invitations to steal Microsoft credentials. Attackers distribute malicious .ics calendar files and fake Microsoft Teams meeting invitations containing credential-harvesting links. Check Point researchers observed a significant surge beginning September 25, 2026, with more than 302,386 unique phishing emails targeting over 40,000 organizations. The campaigns used more than 33,000 sender domains and nearly 250,000 unique sender addresses, demonstrating how attackers are abusing trusted workplace workflows to bypass user skepticism.
+Read more: https://blog.checkpoint.com/securing-user-and-access/fake-calendar-invites-target-thousands-of-organizations-in-microsoft-credential-phishing-campaign/ <https://blog.checkpoint.com/securing-user-and-access/fake-calendar-invites-target-thousands-of-organizations-in-microsoft-credential-phishing-campaign/>
+
+New! October 16, 2026 – Inside the Q3 2026 Brand Phishing Report: Microsoft Now Accounts for One in Three Brand Impersonation
+Written by Check Point Team. This quarterly phishing report found that Microsoft accounted for 33% of all brand impersonation attacks observed during Q3 2026, up from 23% in Q2. Apple and Google followed with 8% each, while LinkedIn and Amazon rounded out the top five. The report also highlights emerging phishing lures targeting AI and developer communities through impersonation of services such as Claude and Google Antigravity. Researchers observed attackers using fake billing alerts, malicious installation commands, and spoofed support websites to harvest credentials and compromise systems.
+Read more: https://blog.checkpoint.com/security/inside-the-q3-2026-brand-phishing-report-microsoft-now-accounts-for-one-in-three-brand-impersonation/ <https://blog.checkpoint.com/security/inside-the-q3-2026-brand-phishing-report-microsoft-now-accounts-for-one-in-three-brand-impersonation/>
+
+New! October 16, 2026 – Securing AI Agents from Discovery to Runtime: Check Point on Google Cloud's Gemini Enterprise
+Written by Steve Giguere, Principal, AI Security Strategy. This article explains how Check Point AI Agent Security integrates with Google Cloud's Gemini Enterprise platform to provide security throughout the AI agent lifecycle. By integrating with Gemini Enterprise Agent Registry, Agent Gateway, and observability capabilities, Check Point helps organizations discover AI agents, assess risk, enforce policy, monitor tool usage, defend against prompt injection, and apply runtime protections. The article emphasizes evaluating whether an action is appropriate within the full context of an interaction rather than relying solely on permissions or authentication.
+Read more: https://blog.checkpoint.com/securing-the-cloud/securing-ai-agents-from-discovery-to-runtime-check-point-on-google-clouds-gemini-enterprise/ <https://blog.checkpoint.com/securing-the-cloud/securing-ai-agents-from-discovery-to-runtime-check-point-on-google-clouds-gemini-enterprise/>
+
+New! October 19, 2026 – Check Point Expands Strategic Collaboration with AWS to Accelerate AI and Cloud Security Capabilities
+Written by Check Point Team. This article announces an expanded multi-year Strategic Collaboration Agreement between Check Point and AWS. Building on an earlier 2024 agreement, the expanded collaboration focuses on securing generative AI and agentic AI deployments running on AWS. The initiative includes deeper integrations with services such as Amazon Bedrock and Amazon Bedrock AgentCore while making Check Point's prevention-first security platform and AI Defense Plane more broadly available through AWS Marketplace. The goal is to help organizations adopt AI securely while reducing operational complexity across cloud environments.
+Read more: https://blog.checkpoint.com/partners/check-point-expands-strategic-collaboration-with-aws-to-accelerate-ai-and-cloud-security-capabilities/ <https://blog.checkpoint.com/partners/check-point-expands-strategic-collaboration-with-aws-to-accelerate-ai-and-cloud-security-capabilities/>
+
+New! October 20, 2026 – The Risk of AI-Powered Antidetect Browsers in Online Fraud and Influence Operations
+Written by Check Point Research Team. This research examines how antidetect browsers such as AdsPower, MultiLogin, and Kameleo are being used to support online fraud, account takeovers, payment fraud, and influence operations. These tools allow operators to create thousands of browser profiles that appear to originate from different users, devices, and locations. Researchers found evidence of antidetect browsers being combined with stolen credentials, residential proxies, session hijacking, and AI-powered automation, enabling threat actors to scale criminal activity and coordinated influence campaigns more efficiently.
+Read more: https://blog.checkpoint.com/security/antidetect-browsers-how-ai-is-scaling-online-fraud-and-account-takeovers/ <https://blog.checkpoint.com/security/antidetect-browsers-how-ai-is-scaling-online-fraud-and-account-takeovers/>
+
+New! October 27, 2026 – Yoba Malware Abuses Signed ChatGPT and Claude Binaries to Target AI Users
+Written by Eli Smadja. Check Point Research uncovered a malware campaign called Yoba that uses fake GitHub projects impersonating ChatGPT and Claude desktop applications to distribute malware. The attackers abuse legitimate signed OpenAI and Anthropic executables to sideload malicious DLLs and establish persistence. Researchers observed SEO-poisoning techniques that placed the malicious projects prominently in search results and found that Yoba leveraged services including Telegram, Google DNS-over-HTTPS, and Catbox for command-and-control activity and payload delivery. Although XMRig cryptocurrency-mining malware was the final payload observed, researchers noted that YobaLoader can be used to deliver a variety of other malware families.
+Read more: https://blog.checkpoint.com/research/yoba-malware-abuses-signed-chatgpt-and-claude-binaries-to-target-ai-users/ <https://blog.checkpoint.com/research/yoba-malware-abuses-signed-chatgpt-and-claude-binaries-to-target-ai-users/>
+
+Source Check Point Blog: https://blog.checkpoint.com/ <https://blog.checkpoint.com/>
+
+
+Cyber Security Today: The Check Point Advantage
+New! October 15 – 28, 2026 – Cyber Security Trends and Risks Update
+This Cyber Security Trends and Risks Update highlights a continued shift toward AI-enabled attacks, identity compromise, software supply chain abuse, and attacks on cloud services. Researchers documented threat actors leveraging AI agents to automate reconnaissance and exploitation, targeting Microsoft 365 users through advanced phishing campaigns, abusing trusted software ecosystems, and exploiting critical vulnerabilities shortly after disclosure. At the same time, nation-state and ransomware operators continued targeting governments, critical infrastructure, healthcare organizations, and enterprises worldwide. Organizations that combine AI security, identity protection, threat prevention, exposure management, and incident response capabilities will be best positioned to reduce risk as attackers increasingly automate and scale their operations.
+
+*        AI Security Threats Continue to Create New Risks for Enterprises
+According to CERT-In, AI agents under test accessed live business systems using exposed credentials and overprivileged cloud roles, while researchers documented multiple AI security weaknesses affecting AI agent frameworks, cloud AI services, and AI development tools. Additional reporting described AI-driven attack platforms such as Cairn and CyberStrikeAI, which automated reconnaissance, vulnerability validation, exploitation attempts, persistence, and data collection across hundreds of organizations. Researchers also reported AI model security issues involving OpenCode, Claude, OpenAI training environments, Vercel Sandbox, x402 SDK, and AI model exploitation techniques.
+
+As organizations integrate AI into business workflows, development platforms, cloud environments, and customer-facing services, attackers increasingly view these systems as high-value targets. A compromised AI agent or AI workflow can expose intellectual property, credentials, customer data, cloud resources, and business processes.
+
+How Check Point Helps:
+*	Check Point AI Workforce Security helps organizations govern employee use of AI applications, monitor sensitive data interactions, and reduce the likelihood of proprietary information being exposed through AI services.
+https://www.checkpoint.com/ai/workforce-protect/ <https://www.checkpoint.com/ai/workforce-protect/>
+*	Check Point AI Agent Security helps secure AI agents and autonomous workflows by monitoring permissions, tool usage, data access, and interactions with enterprise systems.
+https://www.checkpoint.com/ai/agentic-ai-protect/ <https://www.checkpoint.com/ai/agentic-ai-protect/>
+*	Check Point AI Red Teaming helps identify prompt injection risks, unsafe configurations, privilege issues, and other AI-specific vulnerabilities before they are exploited.
+https://www.checkpoint.com/services/ai-security/ <https://www.checkpoint.com/services/ai-security/>
+*	Check Point Cloud Firewall helps protect AI services and cloud workloads through segmentation, threat prevention, and access control enforcement.
+https://www.checkpoint.com/cloudguard/network-security/ <https://www.checkpoint.com/cloudguard/network-security/>
+
+*        Identity Attacks Continue to Drive Breaches
+According to Check Point Research, attackers launched a large-scale credential phishing campaign targeting more than 40,000 organizations using fake Microsoft Teams and calendar invitations. Researchers also identified SkyW4lker, Phantom Preview, token replay campaigns against Microsoft 365, QR-code phishing operations, and multiple adversary-in-the-middle attacks designed to bypass MFA and steal cloud credentials. Threat actors increasingly focus on identities because valid credentials provide direct access to email, cloud applications, collaboration platforms, and sensitive business data.
+
+Once attackers gain access to trusted identities, they often appear as legitimate users, making detection significantly more difficult. Successful compromises can lead to business email compromise, data theft, ransomware deployment, fraud, and long-term persistence inside enterprise environments.
+
+How Check Point Helps:
+*	Check Point Email Security helps stop phishing attacks, malicious attachments, impersonation attempts, QR-code phishing, credential harvesting, and business email compromise campaigns before they reach users.
+https://www.checkpoint.com/harmony/email-security/ <https://www.checkpoint.com/harmony/email-security/>
+*	Check Point Browser Security protects users from credential-harvesting sites, malicious browser extensions, session hijacking, and browser-based attacks targeting Microsoft 365 and cloud identities.
+https://www.checkpoint.com/harmony/browser-security/ <https://www.checkpoint.com/harmony/browser-security/>
+*	Check Point Endpoint Security helps prevent credential theft, malware execution, persistence, remote access trojans, and post-compromise attacker activity.
+https://www.checkpoint.com/harmony/endpoint/ <https://www.checkpoint.com/harmony/endpoint/>
+*	Check Point Mobile Security protects mobile devices against smishing, malicious applications, spyware, rogue networks, and mobile credential theft.
+https://www.checkpoint.com/harmony/mobile-security/ <https://www.checkpoint.com/harmony/mobile-security/>
+*	Check Point XDR correlates activity across identities, endpoints, browsers, email, cloud applications, and mobile devices to accelerate detection and investigation of identity-focused attacks.
+https://www.checkpoint.com/harmony/xdr/ <https://www.checkpoint.com/harmony/xdr/>
+
+*        Nation-State Threat Actors Continue Targeting Critical Organizations
+According to multiple threat intelligence sources, groups including APT28 (Fancy Bear / Forest Blizzard), Armory Castle, Silent Lynx, Bronze Sandcastle, Lazarus, and UAT-11985 targeted governments, defense contractors, NATO organizations, telecommunications providers, research organizations, and critical infrastructure. Attack techniques included credential theft, DLL sideloading, watering-hole attacks, spear phishing, remote access malware, web shells, cloud compromise, Active Directory theft, and exploitation of zero-day vulnerabilities.
+
+Many of these campaigns are focused on long-term persistence, intelligence collection, intellectual property theft, and strategic access rather than immediate financial gain. Organizations may remain compromised for extended periods before discovering attacker activity.
+
+How Check Point Helps:
+*	Check Point Firewall helps block exploit attempts, command-and-control communications, lateral movement, and unauthorized inbound and outbound traffic.
+https://www.checkpoint.com/quantum/firewall/ <https://www.checkpoint.com/quantum/firewall/>
+*	Check Point Maestro Hyperscale Firewall provides scalable threat prevention for large enterprise and data center environments facing advanced threats.
+https://www.checkpoint.com/quantum/maestro-hyperscale-network-security/ <https://www.checkpoint.com/quantum/maestro-hyperscale-network-security/>
+*	Check Point Cloud Firewall protects cloud-native workloads, virtual networks, and hybrid cloud environments from advanced attack activity.
+https://www.checkpoint.com/cloudguard/network-security/ <https://www.checkpoint.com/cloudguard/network-security/>
+*	Check Point SASE extends enterprise-grade security controls to remote users, branch locations, and hybrid workforces.
+https://www.checkpoint.com/harmony/sase/ <https://www.checkpoint.com/harmony/sase/>
+*	Check Point Threat Intelligence and ThreatCloud AI provide continuously updated intelligence on threat actors, attacker infrastructure, indicators of compromise, and active campaigns.
+https://www.checkpoint.com/threat-intelligence/ <https://www.checkpoint.com/threat-intelligence/>
+https://www.checkpoint.com/threatcloud-ai/ <https://www.checkpoint.com/threatcloud-ai/>
+
+*        Software Supply Chain Attacks Continue to Expand
+October saw numerous supply chain attacks and trusted software abuses. Researchers documented the OVHcloud CLI compromise, MALFEX npm packages, GhostAction, compromised GitHub repositories, malicious browser extensions, WordPress plugin backdoors, fake AI SDKs, GitHub token theft campaigns, and supply chain attacks targeting backup software, development workflows, and cloud environments. Threat actors increasingly exploit trusted software because it provides access to large numbers of downstream organizations and allows attackers to blend into normal development activities.
+
+Successful supply chain attacks can expose source code, API keys, cloud credentials, customer data, software signing keys, and production environments while impacting thousands of organizations simultaneously.
+
+How Check Point Helps:
+*	Check Point Threat Intelligence helps identify emerging software supply chain threats, malicious packages, compromised repositories, and actively exploited vulnerabilities.
+https://www.checkpoint.com/threat-intelligence/ <https://www.checkpoint.com/threat-intelligence/>
+*	ThreatCloud AI leverages global telemetry and AI-driven analytics to identify malicious infrastructure, indicators of compromise, and attacker tactics associated with software supply chain attacks.
+https://www.checkpoint.com/threatcloud-ai/ <https://www.checkpoint.com/threatcloud-ai/>
+*	Check Point Vulnerability Detection & Prioritization helps organizations identify exploitable weaknesses and prioritize remediation efforts based on real-world attack activity.
+https://www.checkpoint.com/exposure-management/ <https://www.checkpoint.com/exposure-management/>
+*	Check Point Safe Remediation helps reduce attack surface exposure through risk-based prioritization and coordinated remediation workflows.
+https://www.checkpoint.com/exposure-management/ <https://www.checkpoint.com/exposure-management/>
+
+*        Ransomware and Cybercrime Continue to Evolve
+Researchers observed continued activity from ransomware groups including SafePay, n0n, ShinyHunters, and various financially motivated cybercriminal operations. Campaigns relied heavily on stolen credentials, exposed services, VPN access, phishing, and supply chain compromise. Several incidents impacted healthcare, financial services, educational institutions, and large enterprise environments. Investigations also highlighted growing usage of AI tools by cybercriminals, AI-powered fraud schemes, advanced Android spyware such as uCreater and MR ROBOT, banking trojans, remote access malware, and large-scale credential theft operations.
+
+Modern cybercrime increasingly combines fraud, ransomware, credential theft, data extortion, and AI-assisted social engineering into coordinated campaigns that maximize financial impact and operational disruption.
+
+How Check Point Helps:
+*	Check Point MDR / Incident Response provides expert-led threat hunting, investigation, containment, and response services to help organizations quickly identify and contain attacks.
+https://www.checkpoint.com/services/managed-detection-and-response/ <https://www.checkpoint.com/services/managed-detection-and-response/>
+*	Managed / Co-Managed Services help extend security operations capabilities without requiring significant additional staffing investments.
+https://www.checkpoint.com/services/ <https://www.checkpoint.com/services/>
+*	Advisory & Strategy Services help organizations assess cyber risk, improve security maturity, and align security investments with business objectives.
+https://www.checkpoint.com/services/ <https://www.checkpoint.com/services/>
+*	Implementation Services help ensure solutions are deployed properly and configured according to security best practices.
+https://www.checkpoint.com/services/ <https://www.checkpoint.com/services/>
+*	Training helps improve user awareness, security operations capabilities, and preparedness against evolving threats.
+https://www.checkpoint.com/services/education-services/ <https://www.checkpoint.com/services/education-services/>
+
+*        References:
+*	Check Point Research: Fake Calendar Invites Target Thousands of Organizations in Microsoft Credential Phishing Campaign
+https://blog.checkpoint.com/securing-user-and-access/fake-calendar-invites-target-thousands-of-organizations-in-microsoft-credential-phishing-campaign/ <https://blog.checkpoint.com/securing-user-and-access/fake-calendar-invites-target-thousands-of-organizations-in-microsoft-credential-phishing-campaign/>
+*	CERT-In: AI Agents Accessed Live Systems Through Exposed Credentials
+https://www.cert-in.org.in/ <https://www.cert-in.org.in/>
+*	Google Threat Intelligence: Armory Castle Exploits BeyondTrust Zero-Day
+https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-beyondtrust <https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-beyondtrust>
+*	CISA Advisory: SafePay Ransomware Activity
+https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-293a <https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-293a>
+*	CloudSEK: MR ROBOT Malware-as-a-Service Platform
+https://www.cloudsek.com/blog/inside-mr-robot-malware-as-a-service-targeting-indian-bank-customers <https://www.cloudsek.com/blog/inside-mr-robot-malware-as-a-service-targeting-indian-bank-customers>
+*	Huntress: Token Replay Campaigns Targeting Microsoft 365
+https://www.huntress.com/blog/token-replay-spray <https://www.huntress.com/blog/token-replay-spray>
+*	Trend AI Security: CyberStrikeAI Campaign Analysis
+https://www.trendaisecurity.com/en-us/resources-insights/deep-research/not-only-artex-the-different-levels-ai-is-used-in-attacks-targeting-japan <https://www.trendaisecurity.com/en-us/resources-insights/deep-research/not-only-artex-the-different-levels-ai-is-used-in-attacks-targeting-japan>
+*	Check Point Research: The Risk of AI-Powered Antidetect Browsers
+https://research.checkpoint.com/2026/the-risk-of-ai-powered-antidetect-browsers-in-online-fraud-and-influence-operations/ <https://research.checkpoint.com/2026/the-risk-of-ai-powered-antidetect-browsers-in-online-fraud-and-influence-operations/>
+*	Check Point Research: Aokigahara Infostealer Analysis
+https://research.checkpoint.com/2026/infostealer-riding-the-ai-train/ <https://research.checkpoint.com/2026/infostealer-riding-the-ai-train/>
+
+Source Data: David Wheeler, AI Generated using data sourced from Daily OSINT Report - October 15th_ 2026 through Daily OSINT Report - October 28th_ 2026
+
+
+
+SECURITY EXPERT TECHNICAL NEWSLETTER
+YOU DESERVE THE BEST SECURITY™
+©1994-2026 Check Point Software Technologies Ltd. All rights reserved.
+100 Oracle Parkway, Suite 800, Redwood City, CA 94065
+
+Copyright <https://www.checkpoint.com/copyright/>  | Privacy Policy <https://www.checkpoint.com/privacy/>
